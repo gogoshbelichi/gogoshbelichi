@@ -10,8 +10,6 @@ A microservice system with a BFF gateway, gRPC auth service, RabbitMQ-driven aud
 
 **[▶ Demo video](https://www.youtube.com/watch?v=u4mzVW7G5Ag)** · **[📐 Architecture & details](https://gist.github.com/gogoshbelichi/5f801b3be9b9e4c21c62855e50750525)** · **[🎨 Figma prototype](https://www.figma.com/proto/86x35tiXLiXQgPem6Ow5Ce/VetPlatform-CRM?page-id=0%3A1&node-id=23-5&scaling=contain&content-scaling=fixed)**
 
-<sub>The source code is private and available on request.</sub>
-
 ### 🛠 Stack
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white)
